@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Goldwells Technologies Limited delivers technology solutions, general contracts, procurement and supply, construction and engineering, printing, and digital marketing services in Nigeria.">
+  <meta name="theme-color" content="#0b1d3a">
+  <title>Goldwells Technologies Limited | Solutions. Supply. Delivery.</title>
+  <style>
+    :root{--navy:#0b1d3a;--navy2:#132d52;--gold:#d6ad52;--ink:#182437;--muted:#64748b;--paper:#f6f8fb;--white:#fff;--line:#e3e8ef}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.65;background:#fff}
+    a{color:inherit}a:focus,button:focus,input:focus,textarea:focus,select:focus{outline:3px solid #f2c96d;outline-offset:3px}
+    .skip{position:absolute;left:-9999px;top:0;background:#fff;color:#000;padding:12px;z-index:99}.skip:focus{left:12px}
+    .wrap{width:min(1160px,92%);margin:auto}.top{background:var(--navy);color:#e8edf5;font-size:.88rem;padding:8px 0}.top .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    header{background:#fff;position:sticky;top:0;z-index:20;box-shadow:0 2px 14px #0b1d3a12}.nav{display:flex;align-items:center;justify-content:space-between;min-height:78px;gap:20px}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none}.mark{width:44px;height:44px;border-radius:10px;background:var(--navy);color:var(--gold);display:grid;place-items:center;font-weight:900;font-size:1.15rem;border:2px solid var(--gold)}
+    .brand strong{display:block;color:var(--navy);font-size:1.02rem;letter-spacing:.03em}.brand small{display:block;color:var(--muted);font-size:.7rem;letter-spacing:.16em}
+    nav{display:flex;align-items:center;gap:22px}nav a{text-decoration:none;font-weight:700;font-size:.9rem;color:#24344c}nav a:hover{color:#9b741f}
+    .btn{display:inline-block;padding:13px 20px;border-radius:5px;background:var(--gold);color:var(--navy);font-weight:800;text-decoration:none;border:0;cursor:pointer}.btn.dark{background:var(--navy);color:#fff}.menu{display:none;background:none;border:1px solid var(--line);padding:9px 12px;border-radius:5px;color:var(--navy);font-weight:bold}
+    .hero{background:linear-gradient(110deg,#091a34f2,#0b1d3ae8),radial-gradient(circle at 80% 20%,#38577d,transparent 45%);color:#fff;padding:100px 0 92px}
+    .eyebrow{color:var(--gold);font-weight:800;text-transform:uppercase;letter-spacing:.16em;font-size:.78rem}.hero h1{font-size:clamp(2.4rem,5vw,4.6rem);line-height:1.08;max-width:800px;margin:18px 0}.hero p{font-size:1.12rem;color:#d8e1ef;max-width:680px}.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}.outline{border:1px solid #d9e2ef;color:#fff;background:transparent}
+    section{padding:76px 0}.section-head{max-width:720px;margin-bottom:34px}.section-head h2{font-size:clamp(1.8rem,3vw,2.6rem);color:var(--navy);line-height:1.2;margin:8px 0 12px}.section-head p{color:var(--muted);margin:0}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{border:1px solid var(--line);border-radius:9px;padding:25px;background:#fff}.card .num{color:#a77c23;font-weight:900;font-size:.8rem;letter-spacing:.1em}.card h3{color:var(--navy);margin:10px 0 8px}.card p{color:var(--muted);margin:0}
+    .about{background:var(--paper)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.about-panel{background:var(--navy);color:#fff;padding:34px;border-radius:10px;border-bottom:5px solid var(--gold)}.about-panel h3{font-size:1.6rem;margin-top:0}.about-panel p{color:#d8e1ef}
+    .ticks{padding:0;list-style:none}.ticks li{padding:9px 0;border-bottom:1px solid #ffffff24}.ticks li:before{content:"✓";color:var(--gold);font-weight:bold;margin-right:10px}
+    .portfolio{background:#fff}.project{min-height:185px;background:linear-gradient(135deg,#102747,#24466d);border-radius:9px;padding:24px;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;border-bottom:4px solid var(--gold)}.project small{color:#f0cf83;text-transform:uppercase;letter-spacing:.12em}.project strong{font-size:1.15rem;margin-top:5px}.project span{color:#d8e1ef;font-size:.9rem}
+    .procure{background:var(--paper)}.procure-box{background:#fff;border:1px solid var(--line);padding:30px;border-radius:9px;display:flex;justify-content:space-between;align-items:center;gap:25px}.procure-box p{color:var(--muted);margin-bottom:0}
+    .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:35px}.contact-info{background:var(--navy);color:#fff;padding:30px;border-radius:9px}.contact-info h3{margin-top:0}.contact-info p{color:#d8e1ef}.contact-info a{color:#f0cf83}.form{border:1px solid var(--line);padding:28px;border-radius:9px}.field{margin-bottom:16px}.field label{display:block;font-weight:700;margin-bottom:6px;color:var(--navy)}input,textarea,select{width:100%;padding:12px;border:1px solid #cbd5e1;border-radius:5px;font:inherit;background:#fff;color:var(--ink)}textarea{min-height:125px;resize:vertical}.hint{font-size:.84rem;color:var(--muted)}
+    footer{background:#07162c;color:#d8e1ef;padding:30px 0}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot a{color:#f0cf83}
+    .wa{position:fixed;right:20px;bottom:20px;background:#147a47;color:#fff;text-decoration:none;padding:13px 17px;border-radius:30px;font-weight:800;box-shadow:0 4px 18px #0003;z-index:30}
+    @media(max-width:850px){nav{display:none;position:absolute;top:78px;left:0;right:0;background:#fff;padding:20px 4%;box-shadow:0 8px 14px #0001;flex-direction:column;align-items:flex-start}nav.open{display:flex}.menu{display:block}.nav>.btn{display:none}.grid{grid-template-columns:repeat(2,1fr)}.about-grid,.contact-grid{grid-template-columns:1fr}}
+    @media(max-width:560px){.hero{padding:76px 0}.grid{grid-template-columns:1fr}section{padding:58px 0}.procure-box{align-items:flex-start;flex-direction:column}.top .wrap{font-size:.78rem}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+  </style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<div class="top"><div class="wrap"><span>General Contracts • Procurement • Technology • Engineering</span><span>Nigeria | <a href="mailto:Goldwellstech2026@gmail.com">Goldwellstech2026@gmail.com</a> | 08132942722</span></div></div>
+<header><div class="wrap nav">
+  <a class="brand" href="#home" aria-label="Goldwells Technologies Limited home"><span class="mark" aria-hidden="true">GT</span><span><strong>GOLDWELLS TECHNOLOGIES</strong><small>LIMITED</small></span></a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+  <nav id="main-nav" aria-label="Main navigation"><a href="#about">About</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#procurement">Tenders & RFQ</a><a href="#contact">Contact</a></nav>
+  <a class="btn dark" href="#contact">Request a Quote</a>
+</div></header>
+<main id="main">
+<section class="hero" id="home"><div class="wrap">
+  <div class="eyebrow">Reliable solutions. Professional delivery.</div>
+  <h1>Building connections.<br>Delivering results.</h1>
+  <p>Goldwells Technologies Limited provides integrated technology, procurement, construction, general contracting, printing and digital marketing services to public and private sector organisations across Nigeria.</p>
+  <div class="hero-actions"><a class="btn" href="#services">Explore our services</a><a class="btn outline" href="#contact">Discuss a project</a></div>
+</div></section>
+<section class="about" id="about"><div class="wrap about-grid">
+  <div><div class="eyebrow">Who we are</div><div class="section-head"><h2>A dependable partner for projects and supply needs.</h2><p>Goldwells Technologies Limited is positioned to support government agencies, NGOs and private organisations with coordinated services, responsive communication and a commitment to quality delivery.</p></div><p>We work to understand each client's requirements, define a practical scope of work and coordinate the resources needed to deliver professionally. Our approach is built around accountability, clear communication and fit-for-purpose solutions.</p></div>
+  <div class="about-panel"><h3>Our commitment</h3><p>To provide dependable services and practical solutions that help clients execute their operations and projects efficiently.</p><ul class="ticks"><li>Professional service coordination</li><li>Quality-conscious delivery</li><li>Responsive client communication</li><li>Transparent scope and requirements</li></ul></div>
+</div></section>
+<section id="services"><div class="wrap"><div class="section-head"><div class="eyebrow">What we do</div><h2>Our services</h2><p>One coordinated point of contact for a broad range of organisational and project requirements.</p></div>
+<div class="grid">
+  <article class="card"><span class="num">01 / TECHNOLOGY</span><h3>Technology Solutions</h3><p>Technology products, IT support solutions and practical digital systems to support business and institutional operations.</p></article>
+  <article class="card"><span class="num">02 / CONTRACTS</span><h3>General Contracts</h3><p>Contract support and project coordination aligned with defined client specifications, scope and delivery requirements.</p></article>
+  <article class="card"><span class="num">03 / PROCUREMENT</span><h3>Procurement & Supply</h3><p>Sourcing, supply coordination and delivery of goods and materials in line with client requirements.</p></article>
+  <article class="card"><span class="num">04 / ENGINEERING</span><h3>Construction & Engineering</h3><p>Construction-related services and engineering project support, with attention to workmanship, safety and quality.</p></article>
+  <article class="card"><span class="num">05 / PRINT</span><h3>Printing & General Supplies</h3><p>Printing, branded materials, office supplies and other general supply requirements for organisations.</p></article>
+  <article class="card"><span class="num">06 / DIGITAL</span><h3>Digital Marketing</h3><p>Digital visibility, content support and online marketing services to help organisations communicate with their audiences.</p></article>
+</div></div></section>
+<section class="portfolio" id="portfolio"><div class="wrap"><div class="section-head"><div class="eyebrow">Our work</div><h2>Project portfolio</h2><p>This section is ready for verified project references, photographs and client-approved case studies. No project claims have been added without supporting details.</p></div>
+<div class="grid"><div class="project"><small>Portfolio entry 01</small><strong>Procurement & Supply</strong><span>Add project title, client (if approved), scope and completion year.</span></div><div class="project"><small>Portfolio entry 02</small><strong>Construction & Engineering</strong><span>Add project summary and approved site photographs.</span></div><div class="project"><small>Portfolio entry 03</small><strong>Technology & Digital</strong><span>Add solution delivered, outcomes and relevant visuals.</span></div></div>
+</div></section>
+<section class="procure" id="procurement"><div class="wrap"><div class="section-head"><div class="eyebrow">Work with us</div><h2>Tenders, procurement & RFQ</h2><p>We welcome enquiries, requests for quotation and procurement opportunities from public institutions, NGOs and private-sector organisations.</p></div>
+<div class="procure-box"><div><h3>Have a requirement or invitation to bid?</h3><p>Send the scope of work, specifications, quantities, delivery location and submission deadline. Our team will review the information and respond.</p></div><a class="btn dark" href="#contact">Submit an enquiry</a></div></div></section>
+<section id="contact"><div class="wrap"><div class="section-head"><div class="eyebrow">Get in touch</div><h2>Let's discuss your requirements.</h2><p>Contact Goldwells Technologies Limited for service enquiries, quotations, partnerships and tender opportunities.</p></div>
+<div class="contact-grid"><div class="contact-info"><h3>Contact information</h3><p><strong>Email</strong><br><a href="mailto:Goldwellstech2026@gmail.com">Goldwellstech2026@gmail.com</a></p><p><strong>Telephone</strong><br><a href="tel:+2348132942722">+234 813 294 2722</a></p><p><strong>Location</strong><br>Nigeria</p><p>For an RFQ, include your organisation, item or service description, quantities, specifications and required delivery timeline.</p></div>
+<form class="form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+  <input type="hidden" name="form-name" value="contact">
+  <p hidden><label>Do not fill this out: <input name="bot-field"></label></p>
+  <div class="field"><label for="name">Full name</label><input id="name" name="name" autocomplete="name" required></div>
+  <div class="field"><label for="organisation">Organisation</label><input id="organisation" name="organisation" autocomplete="organization"></div>
+  <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+  <div class="field"><label for="subject">Enquiry type</label><select id="subject" name="subject"><option>General enquiry</option><option>Request for quotation (RFQ)</option><option>Tender / procurement opportunity</option><option>Partnership</option></select></div>
+  <div class="field"><label for="message">How can we help?</label><textarea id="message" name="message" required></textarea></div>
+  <button class="btn dark" type="submit">Send enquiry</button>
+  <p class="hint">The enquiry form becomes active after deployment on Netlify with form handling enabled.</p>
+</form></div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year">2026</span> Goldwells Technologies Limited. All rights reserved.</span><span>Professional services across Nigeria</span></div></footer>
+<a class="wa" href="https://wa.me/2348132942722?text=Hello%20Goldwells%20Technologies%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener" aria-label="Chat with Goldwells Technologies on WhatsApp">WhatsApp us</a>
+<script>
+  const menuButton=document.querySelector('.menu');
+  const nav=document.querySelector('#main-nav');
+  menuButton.addEventListener('click',()=>{const open=nav.classList.toggle('open');menuButton.setAttribute('aria-expanded',String(open));});
+  nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{nav.classList.remove('open');menuButton.setAttribute('aria-expanded','false');}));
+  document.querySelector('#year').textContent=new Date().getFullYear();
+</script>
+</body></html>
